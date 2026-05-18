@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ba855505-270c-48eb-8dc5-de165bd0ea07">
+  <producedTypes>
+    <objectType typeId="2299d108-0151-4792-8960-19e3ab5b816e" valueTypeId="5e285b74-8762-4f5f-96aa-25032fd8a13f"/>
+    <refType typeId="5571148d-4dec-4609-87de-3999f240610f" valueTypeId="81755e64-65e9-4369-b0f2-081ec8fe059e"/>
+    <selectionType typeId="35ebbcf4-44bc-40a2-8629-43f3078a7a4f" valueTypeId="47c91168-0d97-4830-adf5-e421811fbdc3"/>
+    <listType typeId="93480ab9-4321-46ee-ae31-dc2e2ee473ce" valueTypeId="2ce5d0b1-7dcb-48e1-9fde-10fc5bc58b30"/>
+    <managerType typeId="ddaf4213-3497-47d7-a787-773a676cebd1" valueTypeId="d617f19f-98b1-4621-8be5-06de22b7754d"/>
+  </producedTypes>
+  <name>Документ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.Документ.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+</mdclass:Document>

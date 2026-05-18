@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6ba59724-80b0-4cbc-b692-5b40ed25af76">
+  <producedTypes>
+    <selectionType typeId="5e8fda8e-cbc2-4a72-8a19-e982c663e910" valueTypeId="edb46ea9-fb8a-4c0c-a001-596336174413"/>
+    <listType typeId="e06aa17d-8b20-47dd-a836-fe8bc31abed3" valueTypeId="5e6bc40e-3826-47e4-9633-9ec5d3acb17c"/>
+    <managerType typeId="5850c62e-14fb-45f2-96ed-fa08be4794a4" valueTypeId="395039be-85ae-4efe-a73e-c0984e9137b0"/>
+    <recordSetType typeId="09504200-44ad-4684-9a68-93c67ff74651" valueTypeId="7da647d0-e49b-41f7-9ab3-1cf102d5acc7"/>
+    <recordKeyType typeId="b2ea2e2d-48bb-4733-af83-6bf80c850ac3" valueTypeId="30d5291c-ba96-4e02-9bb9-85d1753f2097"/>
+    <recordType typeId="94e0f6d2-acb5-4192-ba60-56d3dda45252" valueTypeId="9660eb77-bd10-4d05-8f26-9cbe313c20b9"/>
+  </producedTypes>
+  <name>вфывфывфывфывфвф</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вфывфывфывфывфвф</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+</mdclass:AccumulationRegister>
